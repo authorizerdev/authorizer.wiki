@@ -1,0 +1,9 @@
+- [ ] Update authorizer-js lib if api changes are done
+- [ ] Update authorizer-react with authorizer-js release
+- [ ] Update `app/` with latest authorizer-react version
+- [ ] Make a github release
+- [ ] Release for mac from local `sh scripts/build-mac.sh NEW_VERSION`
+- [ ] Update docs
+- [ ] Update heroku main + with-postgres-redis branches
+- [ ] Update railwayapp
+- [ ] Update example folder with latest authorizer versions
